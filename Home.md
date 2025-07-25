@@ -9,7 +9,23 @@
 **Mission Statement:** Analyzing the impact of land use changes on wildfire risk in San Diego County (2001–2021) using geospatial methods, providing insights for sustainable land-use planning and wildfire risk mitigation.  
 
 
-[[_TOC_]]
+- [Project Management](#project-management)
+  - [Work Breakdown Structure](#work-breakdown-structure)
+  - [Gantt Chart](#gantt-chart)
+  - [PERT diagram](#pert-diagram)
+  - [Risk Matrix](#risk-matrix)
+- [Introduction](#introduction)
+- [Materials and Methods](#materials-and-methods)
+  - [Case Study Area](#case-study-area)
+  - [Data, Software, Hardware](#data-software-hardware)
+  - [Methods](#methods)
+- [Results](#results)
+- [Discussion](#discussion)
+- [Conclusion and Outlook](#conclusion-and-outlook)
+- [Affidavit](#affidavit)
+- [Acknowledgements](#acknowledgements)
+- [References](#references)
+  
 # Project Management
 ## Work Breakdown Structure  
 <img width="1024" height="768" alt="I3_WorkBreakdownStructure" src="https://github.com/user-attachments/assets/db7d1766-2e42-4d79-b701-393d83c0094a" />
