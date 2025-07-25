@@ -28,7 +28,7 @@
   
 # Project Management
 ## Work Breakdown Structure  
-<img width="1024" height="768" alt="I3_WorkBreakdownStructure" src="https://github.com/user-attachments/assets/db7d1766-2e42-4d79-b701-393d83c0094a" />
+![GitLab_Banner](https://github.com/user-attachments/assets/16452c2a-115a-4cfd-91a6-be3a2ee78be1)
   
 ## Gantt Chart  
 <img width="1103" height="694" alt="GanttChart" src="https://github.com/user-attachments/assets/5a3028e5-fc1b-4f99-ab00-b74e55ddb640" />
