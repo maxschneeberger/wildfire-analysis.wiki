@@ -1,5 +1,5 @@
-![GitLab_Banner](uploads/94ccc44865dcb42c831c13875a02a9dd/GitLab_Banner.jpg)  
-
+![GitLab_Banner](https://github.com/user-attachments/assets/3e962dac-b60a-483a-9aca-0fc94ca65ac6)
+  
 **project_title:** Impacts of land use changes (2001-2021) on wildfire risk in San Diego County, California  
 **project_acronym:** FLARE – Fire, Land-use, and Risk Evaluation  
 **student_name:** Max Walter Schneeberger  
