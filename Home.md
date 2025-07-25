@@ -31,14 +31,14 @@
 ![GitLab_Banner](https://github.com/user-attachments/assets/16452c2a-115a-4cfd-91a6-be3a2ee78be1)
   
 ## Gantt Chart  
-<img width="1103" height="694" alt="GanttChart" src="https://github.com/user-attachments/assets/5a3028e5-fc1b-4f99-ab00-b74e55ddb640" />
+![GanttChart](https://github.com/user-attachments/assets/5a3028e5-fc1b-4f99-ab00-b74e55ddb640)
   
 ## PERT diagram  
-<img width="2000" height="1414" alt="pert_diagram" src="https://github.com/user-attachments/assets/9f7fcf20-0229-46be-b259-ba7d9da33f9c" />
+![pert_diagram](https://github.com/user-attachments/assets/9f7fcf20-0229-46be-b259-ba7d9da33f9c)
   
 ## Risk Matrix  
-<img width="802" height="767" alt="riskmatrix_1" src="https://github.com/user-attachments/assets/126bd7d7-6d54-4342-b8cb-d1fe91020b70" />
-<img width="803" height="328" alt="riskmatrix_2" src="https://github.com/user-attachments/assets/4873f7ae-a574-42da-af40-db4f5da0ed0d" />
+![riskmatrix_1](https://github.com/user-attachments/assets/126bd7d7-6d54-4342-b8cb-d1fe91020b70)  
+![riskmatrix_2](https://github.com/user-attachments/assets/4873f7ae-a574-42da-af40-db4f5da0ed0d)
    
 # Introduction  
 Severe wildfires have been increasing dramatically in recent years, causing not only significant financial damage but also far-reaching consequences for human health and the environment. This trend is primarily driven by changing climate patterns such as variations in temperature, precipitation and prolonged drought periods. Additionally, detrimental land management also is a contributing factor to the decreasing resilience of ecosystems to uncontrolled fires. Therefore, in addition to combating climate change, it is essential that sensible land use policies are developed. While many countries already have established measures to ensure sustainable land development, additional actions are needed. These include, among others, more granular wildfire hazard evaluations to more effectively evaluate future wildfire risk. (OECD, 2023)
@@ -49,15 +49,15 @@ This study aims to analyze the changes in land use in San Diego County, Californ
 ## Case Study Area  
 San Diego County is situated in Southern California and characterized by a heterogenous geography encompassing coastal regions, mountainous terrains, and arid landscapes. It extends across approximately 10900 square kilometers and accommodates a population exceeding 3 million. The county consists of 18 incorporated cities and numerous non-municipal settlements. The region is defined by hot, dry summers and mild, wet winters forming a Mediterranean climate. San Diego County is also abundant in biodiversity, with ecosystems spanning from chaparral and oak woodlands to coastal wetlands and desert habitats. With its rich history of wildfires, San Diego is an ideal case study location for this project. (KERN, 1977; NASA, 2025; sandiego.org, n.d.) Figure 1 shows a cartographic representation of the study area.  
   
-<img width="2480" height="3508" alt="SanDiegoOverview" src="https://github.com/user-attachments/assets/3d110f0f-70e5-4a75-bac3-225ed1dbdb56" />
+![SanDiegoOverview](https://github.com/user-attachments/assets/3d110f0f-70e5-4a75-bac3-225ed1dbdb56)  
 Figure 1: Map of California - San Diego County highlighted
   
 ## Data, Software, Hardware
 The study relies on several datasets to conduct the WUI extraction analysis and the wildfire risk mapping. Table 1 shows an overview of the used data.
   
 Table 1: Datasets used, including description and source
-<img width="941" height="594" alt="datatable_1" src="https://github.com/user-attachments/assets/0c35a9f0-6fa2-420c-9e17-b1e5998ce89e" />
-<img width="942" height="393" alt="datatable_2" src="https://github.com/user-attachments/assets/32078916-7028-4bbb-9c49-c32999e507df" />
+![datatable_1](https://github.com/user-attachments/assets/0c35a9f0-6fa2-420c-9e17-b1e5998ce89e)  
+![datatable_2](https://github.com/user-attachments/assets/32078916-7028-4bbb-9c49-c32999e507df)
   
 ArcGIS Pro 3.4 is used as the main software package for the analysis workflows. Additionally, Python is utilized for data cleaning and automatization. The entire workflow is conducted on high-performance mobile workstations from HP and Lenovo. 
   
@@ -66,12 +66,12 @@ In the western part of the United States, areas where human settlements progress
   
 Due to the medium extent of the area of interest, this study introduced a mixed approach in mapping wildland-urban interfaces. Two land cover raster files (from 2001 and 2021) clipped to San Diego County published by the U.S. Geological Survey (USGS) served as the main entry point for the analysis. Utilizing ArcGIS Pro, the land cover rasters have been reclassified into two classes, human settlements = 1 and wildland = 0. The remains of the previous classes were set to NODATA cells. To extract WUIs from the reclassified raster images, a zonal statistics approach was employed. First, the entire study area was overlayed with a hexagon grid where each hexagon has an area of two km2. After that, all the cells inside each hexagon which are categorized as urban have been summed up. Based on this calculated value, a threshold range of approximately 150 urban cells to 1800 urban cells was introduced – hexagons that have an urban cell value inside this range have been categorized as WUIs. To validate the results, manual visual assessment was conducted for the whole area of interest. A graphical depiction of the WUI extraction workflow can be seen in Figure 2.
   
-<img width="2000" height="1414" alt="WUI_extracting_workflow" src="https://github.com/user-attachments/assets/18903e2e-6e0f-45a5-94a0-bb2e46f195c1" />
+![WUI_extracting_workflow](https://github.com/user-attachments/assets/18903e2e-6e0f-45a5-94a0-bb2e46f195c1) 
 Figure 2: WUI extraction workflow
   
 The second part of the methodology consisted of a wildfire risk mapping workflow introduced by the Portuguese Municipal Commission for the Defense of the Forest Against Fire (CMDFCI, 2018). A wildfire risk map was constructed from a hazard map and a potential damage map. Hazard is determined as the product of probability and susceptibility and potential damage is calculated as the product of vulnerability and economic value – see Figure 3. 
   
-<img width="2000" height="1414" alt="riskmap_workflow" src="https://github.com/user-attachments/assets/d15ee013-30a5-4b5f-834e-030063fa9f52" />
+![riskmap_workflow](https://github.com/user-attachments/assets/d15ee013-30a5-4b5f-834e-030063fa9f52) 
 Figure 3: wildfire risk mapping workflow
   
 The process of creating a wildfire risk map started with the construction of two essential maps: the hazard map and the potential damage map. The hazard map was derived by considering both the probability and susceptibility of wildfire occurrence in the study area. Probability refers to the likelihood of wildfire occurring, while susceptibility represents the area's vulnerability to wildfires based on environmental factors. These two components were then combined to generate the hazard map, which highlights areas of varying wildfire risk based on these factors.
@@ -82,15 +82,15 @@ Once hazard and potential damage maps have been created, they were combined to p
   
 # Results  
 Figure 4 shows a map of the wildfire risk in San Diego County for the year 2024. Areas with the highest wildfire risk (high and very high) include: the region of Jamul Mountains as well as Sycamore and Cedar Canyon in the south, the region of Sunshine Mountain in the center, San Ysidro Mountain in the northwest, the region around Pine Mountain northwest of the center and Aliso Canyon in the northwestern part of San Diego County.  
-<img width="2480" height="3508" alt="WildfireRiskMap" src="https://github.com/user-attachments/assets/de04a12e-24bf-4be0-a338-38249ef37157" />
+![WildfireRiskMap](https://github.com/user-attachments/assets/de04a12e-24bf-4be0-a338-38249ef37157)  
 Figure 4: Wildfire Risk Map San Diego County (2024)
   
 Figure 5 shows a map of the wildland urban interface expansion from 2001 to 2021. The salmon-colored areas represent the WUIs for 2001 and the green areas represent the additional WUIs that expanded until the year 2021. The expansion corresponds to an area of approximately 100km<sup>2</sup>.  
-<img width="2480" height="3508" alt="WUIextension" src="https://github.com/user-attachments/assets/ea80b57d-56db-433d-8234-d7f6c1dc02d2" />
+![WUIextension](https://github.com/user-attachments/assets/ea80b57d-56db-433d-8234-d7f6c1dc02d2)  
 Figure 5: WUI extension (2001-2021)
   
 Figure 6 shows a map of the high-risk wildland urban interface areas of 2021 (the intersection of the 2021 WUIs with wildfire zones of high or very high risk). Approximately 90km<sup>2</sup> fall in this category.
-<img width="2480" height="3508" alt="HighRiskWUIs" src="https://github.com/user-attachments/assets/78d65e13-6e76-4c1e-9180-0af25a8204ce" />
+![HighRiskWUIs](https://github.com/user-attachments/assets/78d65e13-6e76-4c1e-9180-0af25a8204ce)  
 Figure 6: High Risk WUIs (2021)
 
 # Discussion
