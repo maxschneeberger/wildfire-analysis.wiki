@@ -2,9 +2,6 @@
   
 **project_title:** Impacts of land use changes (2001-2021) on wildfire risk in San Diego County, California  
 **project_acronym:** FLARE – Fire, Land-use, and Risk Evaluation  
-**student_name:** Max Walter Schneeberger  
-**student_email:** max.schneeberger@stud.plus.ac.at  
-**project_gitlab_link:** https://git.sbg.ac.at/s1102917/flare  
   
 **Mission Statement:** Analyzing the impact of land use changes on wildfire risk in San Diego County (2001–2021) using geospatial methods, providing insights for sustainable land-use planning and wildfire risk mitigation.  
 
